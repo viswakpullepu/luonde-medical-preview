@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luonde Medical Centre — Family &amp; Primary Care in Tembisa</title>
+  <meta name="description" content="Luonde Medical Centre provides primary care, chronic disease management, immunisations, and urgent consultations at 4398 Mothibedi St, Ililiba, Tembisa 1632. Call 011 924 6067." />
+  <meta property="og:title" content="Luonde Medical Centre — Tembisa" />
+  <meta property="og:description" content="Precision family &amp; primary healthcare at 4398 Mothibedi St, Ililiba, Tembisa 1632. Call 011 924 6067 or 010 634 4870." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b81f2c'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Emergency Notice Strip -->
+  <div class="emergency-strip" role="region" aria-label="Emergency Notice">
+    <div class="container emergency-inner">
+      <div class="emergency-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Life-threatening emergency? Call 10177 or visit your nearest casualty unit immediately.</span>
+      </div>
+      <div class="emergency-links">
+        <a href="tel:10177">EMS: 10177</a>
+        <a href="tel:+27119246067">Clinic: 011 924 6067</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Luonde Medical Centre Home">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span class="brand-text">
+          <span class="brand-name">Luonde Medical</span>
+          <span class="brand-sub">Tembisa · Est. Primary Care</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#hours">Hours &amp; Access</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-badge" id="live-status" aria-live="polite">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="live-status-text">Checking Hours</span>
+        </span>
+        <a class="btn btn-primary btn-sm mono" href="tel:+27119246067">011 924 6067</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Overview">
+      <canvas id="ecg-canvas" aria-hidden="true"></canvas>
+      <div class="container grid-12 hero-grid">
+        <div class="col-7 hero-main">
+          <div class="kicker">Primary Healthcare · Ililiba, Tembisa 1632</div>
+          <h1>Clinical precision. Community care.</h1>
+          <p class="hero-lead">
+            Comprehensive family medicine, chronic disease management, diagnostics, and walk-in consultations at 4398 Mothibedi Street. Clear guidance, minimal wait times, and attentive doctors.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="tel:+27119246067">Call 011 924 6067</a>
+            <a class="btn btn-outline" href="#hours">Hours &amp; Directions</a>
+          </div>
+          <div class="hero-metrics" aria-label="Clinic Key Information">
+            <div class="metric-cell">
+              <div class="metric-val">Mon–Sat</div>
+              <div class="metric-label">Operating Days</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">011 / 010</div>
+              <div class="metric-label">Dual Reception Lines</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">Ililiba 1632</div>
+              <div class="metric-label">Central Tembisa</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="col-5 hero-aside" id="contact" aria-label="Direct Contact Card">
+          <div class="info-panel">
+            <div class="panel-label">
+              <span>Direct Reception</span>
+              <span class="mono">SA / +27</span>
+            </div>
+            <div class="phone-list">
+              <a class="phone-row" href="tel:+27119246067">
+                011 924 6067
+                <span>Primary Line</span>
+              </a>
+              <a class="phone-row" href="tel:+27106344870">
+                010 634 4870
+                <span>Secondary Line</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="info-panel">
+            <div class="panel-label">
+              <span>Clinic Location</span>
+              <span class="mono">1632</span>
+            </div>
+            <p class="address-block">
+              <strong>Luonde Medical Centre</strong><br />
+              4398 Mothibedi Street, Ililiba<br />
+              Tembisa, 1632, South Africa
+            </p>
+            <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=4398+Mothibedi+St+Ililiba+Tembisa+1632" target="_blank" rel="noopener noreferrer">
+              Open in Google Maps
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Medical Services Matrix -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="col-7">
+            <div class="section-index">01 / SERVICES</div>
+            <h2 id="services-heading">Medical Services Matrix</h2>
+          </div>
+          <div class="col-5">
+            <p class="section-desc">Structured primary and preventative care for individuals, children, and families across Tembisa and surrounding areas.</p>
+          </div>
+        </div>
+
+        <div class="services-matrix">
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-code">SVC-01</span>
+              <span class="service-tag">Primary</span>
+            </div>
+            <h3>General Consultations</h3>
+            <p>Acute illness diagnosis, physical examinations, sick notes, prescriptions, and specialist referrals for adults and children.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-code">SVC-02</span>
+              <span class="service-tag">Ongoing</span>
+            </div>
+            <h3>Chronic Disease Management</h3>
+            <p>Structured monitoring and medication management for hypertension, diabetes, asthma, cholesterol, and thyroid conditions.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-code">SVC-03</span>
+              <span class="service-tag">Family</span>
+            </div>
+            <h3>Women’s &amp; Child Health</h3>
+            <p>Antenatal screenings, family planning, routine childhood immunisations, growth tracking, and wellness checks.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-code">SVC-04</span>
+              <span class="service-tag">Diagnostics</span>
+            </div>
+            <h3>Point-of-Care Testing &amp; Labs</h3>
+            <p>Rapid glucose, blood pressure, urinalysis, HIV counselling &amp; testing, and pathology blood-draw referrals.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-code">SVC-05</span>
+              <span class="service-tag">Urgent</span>
+            </div>
+            <h3>Minor Procedures &amp; Wound Care</h3>
+            <p>Sterile wound dressing, suture removal, minor laceration care, injections, and nebulisation for respiratory flare-ups.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-code">SVC-06</span>
+              <span class="service-tag">Certificates</span>
+            </div>
+            <h3>Medical Assessments</h3>
+            <p>Pre-employment medicals, PDP driver evaluations, school fitness forms, and chronic script renewals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Access -->
+    <section class="section" id="hours" aria-labelledby="hours-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="col-7">
+            <div class="section-index">02 / HOURS &amp; ACCESS</div>
+            <h2 id="hours-heading">Clinic Hours &amp; Directions</h2>
+          </div>
+          <div class="col-5">
+            <p class="section-desc">Walk-ins are welcome. Call ahead to confirm same-day doctor availability or public holiday schedules.</p>
+          </div>
+        </div>
+
+        <div class="grid-12 access-grid">
+          <div class="col-6 hours-card">
+            <div class="panel-label">
+              <span>Operating Schedule</span>
+              <span class="mono">SAST (UTC+2)</span>
+            </div>
+            <table class="hours-table" aria-label="Operating Hours">
+              <tbody>
+                <tr data-days="1,2,3,4,5">
+                  <td>Monday – Friday</td>
+                  <td>08:00 – 17:00</td>
+                </tr>
+                <tr data-days="6">
+                  <td>Saturday</td>
+                  <td>08:00 – 13:00</td>
+                </tr>
+                <tr data-days="0">
+                  <td>Sunday &amp; Public Holidays</td>
+                  <td>Closed</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="col-6 directions-card">
+            <div class="panel-label">
+              <span>Parking &amp; Access</span>
+              <span class="mono">4398 Mothibedi St</span>
+            </div>
+            <ul class="access-points">
+              <li>
+                <span class="access-num">01</span>
+                <span>Located directly on <strong>Mothibedi Street</strong> in Ililiba, Tembisa 1632 with clear street frontage.</span>
+              </li>
+              <li>
+                <span class="access-num">02</span>
+                <span>On-street patient drop-off and accessible ground-floor entry for wheelchairs and prams.</span>
+              </li>
+              <li>
+                <span class="access-num">03</span>
+                <span>Bring your SA ID / passport, medical aid card (if applicable), and any current medication list.</span>
+              </li>
+            </ul>
+            <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=4398+Mothibedi+St+Ililiba+Tembisa+1632" target="_blank" rel="noopener noreferrer">
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="col-7">
+            <div class="section-index">03 / PATIENT FAQ</div>
+            <h2 id="faq-heading">Frequently Asked Questions</h2>
+          </div>
+          <div class="col-5">
+            <p class="section-desc">Quick answers before you visit. Need anything else? Call our reception lines directly.</p>
+          </div>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Do I need an appointment or can I walk in?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Walk-in patients are welcome during all operating hours. To minimise waiting time or check doctor availability, please call <a href="tel:+27119246067" style="text-decoration:underline;">011 924 6067</a> or <a href="tel:+27106344870" style="text-decoration:underline;">010 634 4870</a> before travelling.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>What should I bring to my consultation?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Please bring a valid ID document or passport, your medical aid card if claiming, any previous lab results or hospital discharge notes, and a list of chronic medications you are currently taking.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Do you offer chronic medication renewals?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>Yes. We manage ongoing chronic conditions including high blood pressure, diabetes, and asthma. Routine follow-up checks ensure prescriptions remain safe and up to date.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>What should I do in a medical emergency after hours?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner">
+                <p>For chest pain, severe breathing difficulty, heavy bleeding, or any life-threatening emergency, call EMS immediately on <a href="tel:10177" style="text-decoration:underline;">10177</a> or go directly to the nearest 24-hour hospital emergency unit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid-12 footer-grid">
+        <div class="col-5">
+          <div class="footer-title">Luonde Medical Centre</div>
+          <p style="margin:0; max-width:340px; font-size:0.9rem; color:#cbd5e1;">
+            4398 Mothibedi St, Ililiba<br />
+            Tembisa, 1632, South Africa
+          </p>
+        </div>
+        <div class="col-4">
+          <div class="footer-title">Reception</div>
+          <a class="footer-link mono" href="tel:+27119246067">011 924 6067</a>
+          <a class="footer-link mono" href="tel:+27106344870">010 634 4870</a>
+        </div>
+        <div class="col-3">
+          <div class="footer-title">Navigation</div>
+          <a class="footer-link" href="#services">Services Matrix</a>
+          <a class="footer-link" href="#hours">Hours &amp; Access</a>
+          <a class="footer-link" href="#faq">Patient FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Luonde Medical Centre</span>
+        <span>Primary Care · Tembisa 1632</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Call Bar -->
+  <div class="mobile-call-bar" aria-label="Quick Call Actions">
+    <a href="tel:+27119246067">Call 011 924 6067</a>
+    <a href="tel:+27106344870">Call 010 634 4870</a>
+  </div>
+
+  <script>
+    (function () {
+      // Year
+      var yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      // Scroll progress indicator
+      var progress = document.getElementById('scroll-progress');
+      function updateProgress() {
+        var doc = document.documentElement;
+        var max = doc.scrollHeight - doc.clientHeight;
+        var pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
+        if (progress) progress.style.width = pct.toFixed(2) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      // Live operating status badge (SAST UTC+2)
+      var nowUtc = new Date();
+      var sast = new Date(nowUtc.getTime() + (nowUtc.getTimezoneOffset() + 120) * 60000);
+      var day = sast.getDay(); // 0=Sun, 6=Sat
+      var minutes = sast.getHours() * 60 + sast.getMinutes();
+      var isOpen = (day >= 1 && day <= 5 && minutes >= 480 && minutes < 1020) ||
+                   (day === 6 && minutes >= 480 && minutes < 780);
+      var statusBadge = document.getElementById('live-status');
+      var statusText = document.getElementById('live-status-text');
+      if (statusBadge && statusText) {
+        if (isOpen) {
+          statusBadge.classList.add('is-open');
+          statusText.textContent = 'Open Now';
+        } else {
+          statusText.textContent = 'Closed · Opens 08:00';
+        }
+      }
+
+      // Highlight today's row in hours table
+      document.querySelectorAll('.hours-table tr[data-days]').forEach(function (row) {
+        var days = row.getAttribute('data-days').split(',').map(Number);
+        if (days.indexOf(day) !== -1) row.classList.add('is-today');
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.faq-item');
+          var isOpenItem = item.classList.contains('open');
+          document.querySelectorAll('.faq-item.open').forEach(function (openItem) {
+            openItem.classList.remove('open');
+            var t = openItem.querySelector('.faq-trigger');
+            if (t) t.setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpenItem) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      // Subtle Swiss Grid & Heartbeat Waveform Canvas
+      var canvas = document.getElementById('ecg-canvas');
+      if (canvas && canvas.getContext) {
+        var ctx = canvas.getContext('2d');
+        var w = 0, h = 0, offset = 0;
+
+        function resize() {
+          var rect = canvas.parentElement.getBoundingClientRect();
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = rect.width;
+          h = rect.height;
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function ecgY(x) {
+          var period = 260;
+          var p = ((x + offset) % period + period) % period;
+          var t = p / period;
+          // Crisp low-amplitude clinical ECG pulse
+          if (t > 0.18 && t < 0.24) return -Math.sin(((t - 0.18) / 0.06) * Math.PI) * 5;
+          if (t >= 0.34 && t < 0.37) return 6;
+          if (t >= 0.37 && t < 0.41) return -28 * Math.sin(((t - 0.37) / 0.04) * Math.PI);
+          if (t >= 0.41 && t < 0.44) return 12 * Math.sin(((t - 0.41) / 0.03) * Math.PI);
+          if (t > 0.56 && t < 0.66) return -Math.sin(((t - 0.56) / 0.10) * Math.PI) * 8;
+          return 0;
+        }
+
+        function draw() {
+          ctx.clearRect(0, 0, w, h);
+
+          // Subtle geometric grid
+          ctx.strokeStyle = 'rgba(15, 35, 60, 0.045)';
+          ctx.lineWidth = 1;
+          var step = 48;
+          for (var gx = 0; gx < w; gx += step) {
+            ctx.beginPath();
+            ctx.moveTo(gx, 0);
+            ctx.lineTo(gx, h);
+            ctx.stroke();
+          }
+          for (var gy = 0; gy < h; gy += step) {
+            ctx.beginPath();
+            ctx.moveTo(0, gy);
+            ctx.lineTo(w, gy);
+            ctx.stroke();
+          }
+
+          // Waveform baseline
+          var baseY = h * 0.72;
+          ctx.strokeStyle = 'rgba(184, 31, 44, 0.22)';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          for (var x = 0; x <= w; x += 2) {
+            var y = baseY + ecgY(x);
+            if (x === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.stroke();
+
+          offset += 0.9;
+          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            requestAnimationFrame(draw);
+          }
+        }
+
+        resize();
+        window.addEventListener('resize', resize);
+        draw();
+      }
+    })();
+  </script>
+</body>
+</html>
